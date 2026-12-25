@@ -1,0 +1,28 @@
+{
+ "lg16": [
+  "voices/ref_lg16.wav",
+  [
+   [
+    0.18,
+    "morning light is on the water"
+   ],
+   [
+    6.24,
+    "soft and gold and warm and clear"
+   ]
+  ]
+ ],
+ "lg15": [
+  "voices/ref_lg15.wav",
+  [
+   [
+    0.2,
+    "every star is fading slowly"
+   ],
+   [
+    7.28,
+    "I can feel you standing near"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,9 @@
+stems/
+takes/
+latents/
+songs/
+__pycache__/
+*.log
+pipeline/sq_*.json
+pipeline/held_*
+pipeline/qa_*.txt

@@ -1,0 +1,231 @@
+{
+ "p1": {
+  "Teebo": "t iː _ b oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "div": "d ɪ v _",
+  "script": "s k ɹ ɪ p t _",
+  "hurry": "h ʌ ɹ i",
+  "noon": "n uː n _"
+ },
+ "p2": {
+  "Teebo": "t iː _ b oʊ",
+  "Codex": "k oʊ d _ ɛ k s",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "script": "s k ɹ ɪ p t",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə"
+ },
+ "p3": {
+  "Teebo": "t iː iː _ b oʊ",
+  "Codex": "k oʊ oʊ _ d ɛ k s",
+  "hurry": "h ɜː ɹ i",
+  "reset": "ɹ iː s ɛ t",
+  "div": "d ɪ ɪ v"
+ },
+ "p4": {
+  "Teebo": "t iː _ b oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t"
+ },
+ "p4d": {
+  "Teebo": "t iː _ b oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t"
+ },
+ "p4m": {
+  "Teebo": "t iː _ b oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t"
+ },
+ "q1m": {
+  "Teebo": "t iː iː _ b oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t"
+ },
+ "q2m": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t"
+ },
+ "q3m": {
+  "Teebo": "_ t iː _ b oʊ _",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t"
+ },
+ "r1w": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɔː l t _ m æ n"
+ },
+ "r2w": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː _ ɹ iː _ oʊ",
+  "Altman": "ɔː l t m ə n"
+ },
+ "r1m": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɔː l t _ m æ n"
+ },
+ "r3m": {
+  "Teebo": "tʰ iː b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɑː l t _ m æ n",
+  "would": "w ʊ ʊ ʊ ʊ d",
+  "tokens": "t oʊ k ə n z"
+ },
+ "r4m": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɔ l tʰ _ m æ n",
+  "would": "w ʊ ʊ ʊ ʊ ʊ ʊ d"
+ },
+ "r3w": {
+  "Teebo": "tʰ iː b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɑː l t _ m æ n",
+  "would": "w ʊ ʊ ʊ ʊ d",
+  "tokens": "t oʊ k ə n z"
+ },
+ "r4w": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɔ l tʰ _ m æ n",
+  "would": "w ʊ ʊ ʊ ʊ ʊ ʊ d"
+ },
+ "r5m": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɔː l _ t m ə n"
+ },
+ "r6m": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɔː ɔː l t _ m ə n"
+ },
+ "r7m": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɔː l t m ə n"
+ },
+ "r8m": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɔ l t m ə n",
+  "Sam": "s æ m"
+ },
+ "r7w": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɔː l t m ə n"
+ },
+ "r8w": {
+  "Teebo": "tʰ iː _ b oʊ oʊ",
+  "Codex": "k oʊ _ d ɛ k s",
+  "script": "s k ɹ ɪ p t",
+  "hurry": "h ɜː _ ɹ i",
+  "reset": "ɹ iː _ s ɛ t",
+  "gonna": "ɡ ʌ n ə",
+  "unshipped": "ʌ n _ ʃ ɪ p t",
+  "Dario": "d ɑː ɹ i oʊ",
+  "Altman": "ɔ l t m ə n",
+  "Sam": "s æ m"
+ }
+}
