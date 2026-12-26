@@ -7,3 +7,6 @@ __pycache__/
 pipeline/sq_*.json
 pipeline/held_*
 pipeline/qa_*.txt
+tools/
+clips/
+keep.npy

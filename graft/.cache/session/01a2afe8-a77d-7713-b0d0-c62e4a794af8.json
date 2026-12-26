@@ -1,0 +1,9 @@
+{
+  "lastQuery": "Follow AGENTS.md. Make one clip with clip.py of 2:08-2:24 from 'song/Tibo Baby.mp3' followed by the re-voiced alternate, listen to it, and report in under 150 words: did hearing work, the words you heard, and how each voice sounds (wavy, hoarse, robotic, autotuned, natural). Change no project files other than the clip. Do not commit.",
+  "perAgentQuery": {},
+  "graftReads": 0,
+  "sourceReads": 0,
+  "savedTokens": 0,
+  "injectedPointers": [],
+  "nudges": 0
+}

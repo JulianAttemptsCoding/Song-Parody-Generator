@@ -51,6 +51,10 @@ $PY export.py songs/final.wav songs/final.mp3
 bash checkall.sh final
 ```
 
+`bash remix.sh final` runs the build, calm, mix and export steps in one go. `env.sh` sets the variables if the tools are in `tools/` or `~/song-parody-tools`.
+
+Using Codex or ChatGPT? Start with [AGENTS.md](AGENTS.md).
+
 ## Making a different parody
 
 The timings are specific to this cover, so a new song needs new data:
