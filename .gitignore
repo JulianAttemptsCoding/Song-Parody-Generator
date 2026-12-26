@@ -11,3 +11,5 @@ tools/
 clips/
 keep.npy
 graft/
+.ignore
+pipeline/astra_check.sh

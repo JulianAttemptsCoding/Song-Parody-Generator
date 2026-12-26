@@ -5,7 +5,8 @@ Puts new lyrics on an existing song: same tune, timing and backing track, new wo
 First song: **"Tibo Baby"**, a parody of "Santa Baby" that asks Tibo for a usage reset.
 
 - [`song/Tibo Baby.mp3`](song/Tibo%20Baby.mp3): best version
-- [`song/Tibo Baby (re-voiced alternate).mp3`](song/Tibo%20Baby%20(re-voiced%20alternate).mp3): same take, voice rebuilt with Seed-VC
+- [`song/Tibo Baby (previous).mp3`](song/Tibo%20Baby%20(previous).mp3): the version before GPT-6.3 Astra's fixes by ear
+- [`song/Tibo Baby (re-voiced alternate).mp3`](song/Tibo%20Baby%20(re-voiced%20alternate).mp3): the previous version, voice rebuilt with Seed-VC
 - [`song/lyrics.txt`](song/lyrics.txt)
 
 Everything ran on Windows with an RTX 2060 (6 GB).
@@ -50,6 +51,8 @@ HALL=-18 SEC=1.7 CLEAN=6 AIR=0 $PY studio2.py songs/lead.wav songs/final.wav
 $PY export.py songs/final.wav songs/final.mp3
 bash checkall.sh final
 ```
+
+`bash astra_rebuild.sh` rebuilds the current "Tibo Baby" as `songs/astra_final.mp3`: it runs `remix.sh` with `plan_astra.json`, then `astra_finish.py` applies the hand-timed fixes.
 
 `bash remix.sh final` runs the build, calm, mix and export steps in one go. `env.sh` sets the variables if the tools are in `tools/` or `~/song-parody-tools`.
 
